@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>FRIDAY AI</title></head><body>
+<header><div class="logo">F</div><div><b>FRIDAY AI</b><small>ПЕРСОНАЛЬНЫЙ ФИНАНСОВЫЙ ЦЕНТР</small></div><span id="mode">ЛОКАЛЬНЫЙ РЕЖИМ</span></header>
+<main>
+<section class="hero"><small>ДОБРО ПОЖАЛОВАТЬ</small><h1>Здравствуйте, сэр.</h1><p>Ваш финансовый центр. Данные сохраняются на этом устройстве.</p>
+<label>УЧТЁННЫЙ КАПИТАЛ</label><strong id="balance">0 ₽</strong><div class="line"><span>Цель: <span id="goalLabel">10 000 000 ₽</span></span><span id="percent">0%</span></div><div class="bar"><i id="bar"></i></div></section>
+<div class="stats"><article><small>Доходы</small><b id="income">0 ₽</b></article><article><small>Расходы</small><b id="expense">0 ₽</b></article></div>
+<section class="panel"><h2>Добавить операцию</h2><div class="switch"><button class="active" data-kind="income">Доход</button><button data-kind="expense">Расход</button></div>
+<form id="form"><input id="amount" type="number" min="1" step="0.01" placeholder="Сумма в рублях" required><input id="note" maxlength="70" placeholder="Комментарий (необязательно)"><button class="primary">Сохранить</button></form></section>
+<section class="panel"><div class="heading"><h2>История</h2><button id="export">Экспорт копии</button></div><div id="history"><p class="muted">Пока операций нет.</p></div></section>
+<section class="panel"><h2>Пятница</h2><p id="advice">Сэр, добавьте первую операцию — я рассчитаю учтённый остаток и прогресс к цели.</p><small class="muted">Пока это автономный прототип: он не подключён к банку и не совершает платежи.</small></section>
+<button class="clear" id="clear">Сбросить данные</button></main><footer>FRIDAY AI · ПРОТОТИП 0.1</footer><script src="app.js"></script></body></html>
